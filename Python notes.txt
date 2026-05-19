@@ -1,0 +1,173 @@
+Data  : Raw Facts : Smallest Entity of any information
+
+Number :  is a notation which is used to denote physical quantities
+
+mks :  meter kilogram second
+cgs : centimeter gram second
+fps :  foot pound second
+
+Data Types : 
+String : str
+Integer :  int
+Decimal : float
+Boolean : True, False
+
+PI : 3.1415196583
+
+Normalization : Arrangement of data
+
+
+Data Structure : 
+List : collection of data :  mutable data structure :  changes are possible : [2, 4, 5, 6, 7, 7]
+list methods : 
+append : this will add the element at last index
+pop :  this will remove the element from last index
+
+forward indexing : 
+backward indexing : 
+
+data = [ 2, 4, 5, 7]
+
+Tuple : collection of data :  immutable data structure : changes are not possible : ()
+Set : collection of unique data : mutable data structure : {2, 4, 5, 6}
+Dictionary : collection of key value pair : {key ===>  value}
+
+List Comprehension : 
+Understanding of List
+
+Operators : 
+Arithmetic : =, +=, -=, *=, %=
+Relational : >, <, >=, <=, ==, !=
+Logical : and, or, not
+
+Decision Control Structure : 
+if
+if else
+if elif else
+
+Function : 
+Predefined function  : 
+dir() :
+
+modules : collection of classes and methods
+class : collection of attributes and methods : template/blueprint
+
+Attribute : Properties : instance : Object
+
+integer : class int
+string : class str
+Boolean : class bool
+decimal : class float
+
+modules : 
+math
+random
+collections
+itertools
+
+Permutation : Arrangement of data
+
+Combination : Selection of data
+
+Commands:
+
+ls : list all files and folders
+ls -a : list all files and folders including hidden files
+ls -la : permissions : read, write, execute
+cd : change directory
+cd .. : back from the directory
+pwd : present working directory
+mkdir : make diretory : this will create new folder
+touch : this will be used to create new file
+
+
+Git Commands : 
+git config --global user.name "Krupesh Patel"
+git config --global user.email "krupesh1964@gmail.com"
+git init : this ei;ll initialize the git repository
+git branch -M <barnch-name> : change the branch name
+git status : untracked, added, modified
+
+echo"#assignment">> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/krupesh1964/assignment.git
+git push -u origin main
+
+modules : 
+permutation : arrangement of data
+combination : selection of data
+
+list : 
+[2, 4, 5, 8, 5, 6, 7]
+append : add the element at the last index
+insert(0, "Ram")
+
+Module : 
+math
+os
+random
+sys
+
+numpy
+pandas
+matplotlib
+seasborn
+scipy
+statistics
+
+Libraries : Numpy, Pandas, Matplotlib, Seaborn
+
+Functionas : Set of instructions which performs some particular task
+Predefined Function : Built in Function
+print() : used to display the data
+input() : used to read the data
+id() : address of variable
+type() : used to get the data type of variable
+
+IDE : Integrated Development Environment : Programming
+
+Variable : used to store the value in memory location
+URL : Uniform Resource Locator
+
+module : 
+numpy : pip install numpy
+pandas : pip install pandas
+matplotlib : pip install matplotlib
+seaborn : 
+
+url : uniform resource locator
+www : world wide web : information exchage platform
+
+uri : uniform resource identifier
+urn : uniform resource network
+
+cpu : central processing unit : 
+
+CPU : are general-purpose, 
+GPU : handle parallel tasks (graphics/AI), 
+TPU : are optimized for AI training in data centers, 
+NPU : focus on edge AI inference (mobile),
+DPU : offload network/storage tasks.
+
+CPU : 
+Memory Unit
+ALU : Arithmetic Logic Unit
+control Unit
+
+1 nibble : 4bits
+1 byte : 8 bits
+1 kilo bytes : 1024 bytes
+1 mega bytes : 1024 KB
+1 Giga Bytes : 1024 MB
+1 Tera Bytes : 1024 GB
+
+Inheritance : The process of inheriting the properties of the super class(parent class) into a child class is called inheritance.
+
+1. Single Inheritance
+2. Multiple Inheritance
+3. Multilevel Inheritance
+4. Hierarchical Inheritance
+5. Hybrid Inheritance
